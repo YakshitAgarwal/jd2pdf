@@ -1,0 +1,12 @@
+# Personal data: never commit
+master/master.json
+master/*.pdf
+jobs/
+*.pdf
+
+# Temp / generated
+template/_render_*.html
+master/_try.pdf
+__pycache__/
+*.pyc
+.claude/settings.local.json

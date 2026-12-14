@@ -1,0 +1,63 @@
+{
+  "_readme": "FICTIONAL example data. Copy this file to master/master.json and replace everything with your own true information. Add every project/bullet/skill you have, even ones that do not fit on one page; the tailor step selects from this pool. Bullet 'id' values must be unique.",
+  "basics": {
+    "name": "Jane Doe",
+    "email": "jane.doe@example.com",
+    "linkedin": "linkedin.com/in/janedoe",
+    "linkedin_url": "https://www.linkedin.com/in/janedoe/",
+    "github": "github.com/janedoe",
+    "github_url": "https://github.com/janedoe"
+  },
+  "education": [
+    {
+      "school": "Example Institute of Technology",
+      "dates": "Aug 2022 – May 2026",
+      "degree": "Bachelor of Technology in Computer Science (CGPA: 8.5 / 10.00)",
+      "location": "Springfield, State"
+    }
+  ],
+  "skills": [
+    { "category": "Languages", "items": ["Python", "TypeScript/JavaScript", "Java", "C++"] },
+    { "category": "Frontend", "items": ["React.js", "Next.js", "TailwindCSS"] },
+    { "category": "Backend", "items": ["Node.js", "Express.js", "REST APIs", "JWT"] },
+    { "category": "Databases", "items": ["PostgreSQL", "MongoDB", "Redis"] },
+    { "category": "DevOps & Cloud", "items": ["Git", "Docker", "Linux", "CI/CD", "AWS"] }
+  ],
+  "experience": [
+    {
+      "id": "acme",
+      "org": "Acme Corp",
+      "dates": "Jun 2025 – Aug 2025",
+      "role": "Software Engineering Intern",
+      "location": "Remote",
+      "bullets": [
+        { "id": "ac-1", "tags": ["backend", "api"], "text": "Built REST API endpoints for an internal reporting tool used by the operations team." },
+        { "id": "ac-2", "tags": ["testing", "quality"], "text": "Wrote unit and integration tests that raised coverage of the service from 40% to 75%." }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "taskboard",
+      "name": "TaskBoard",
+      "tech": ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
+      "bullets": [
+        { "id": "tb-1", "tags": ["fullstack", "react"], "text": "Built a Kanban-style task manager with drag-and-drop boards and per-user workspaces." },
+        { "id": "tb-2", "tags": ["backend", "auth", "security"], "text": "Implemented JWT authentication and role-based authorization for shared boards." },
+        { "id": "tb-3", "tags": ["realtime", "backend"], "text": "Added live board updates so collaborators see changes without refreshing." }
+      ]
+    },
+    {
+      "id": "pricewatch",
+      "name": "PriceWatch",
+      "tech": ["Python", "PostgreSQL", "Docker", "GitHub Actions"],
+      "bullets": [
+        { "id": "pw-1", "tags": ["python", "scraping"], "text": "Developed a price tracker that collects product prices on a schedule and stores the history." },
+        { "id": "pw-2", "tags": ["devops", "docker", "cicd"], "text": "Containerized the service with Docker and automated tests and deployment with a CI pipeline." }
+      ]
+    }
+  ],
+  "achievements": [
+    { "id": "ach-1", "tags": ["hackathon"], "text": "Finalist, Example Hackathon 2025." }
+  ]
+}

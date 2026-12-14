@@ -1,0 +1,63 @@
+/* One-page resume, replicating the master PDF (Lato, US Letter). All sizes in pt.
+   Spacing is driven by CSS variables so src/resume.py can tighten it slightly to fit one page. */
+@font-face { font-family: "Lato"; font-weight: 400; font-style: normal; src: url("../fonts/Lato-Regular.ttf"); }
+@font-face { font-family: "Lato"; font-weight: 700; font-style: normal; src: url("../fonts/Lato-Bold.ttf"); }
+@font-face { font-family: "Lato"; font-weight: 400; font-style: italic; src: url("../fonts/Lato-Italic.ttf"); }
+
+@page { size: 8.5in 11in; margin: 0; }
+
+:root {
+  --pad-top: 29.5pt;
+  --sec-gap: 4.9pt;      /* space above each section heading */
+  --entry-gap: 1.4pt;  /* extra space between entries */
+  --line: 12pt;        /* skills / plain lines */
+  --blt-line: 13.3pt;  /* bullet line pitch */
+  --blt-gap: 0pt;      /* extra space between bullets */
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 8.5in; background: #fff; }
+body {
+  font-family: "Lato", sans-serif; font-size: 10pt; line-height: var(--line); color: #000;
+  font-kerning: normal; font-variant-ligatures: common-ligatures;
+}
+.page { padding: var(--pad-top) 36pt 0 36pt; width: 8.5in; }
+
+h1 { font-size: 24.8pt; font-weight: 700; line-height: 30pt; text-align: center; }
+.contact { text-align: center; font-size: 10.9pt; line-height: 13pt; margin-top: -0.3pt; }
+.contact { white-space: nowrap; }
+.contact span { margin: 0 2.5pt; white-space: nowrap; }
+.contact a { color: #000; text-decoration: underline; text-decoration-thickness: 0.4pt; text-underline-offset: 3.4pt; }
+.contact svg { height: 9.5pt; width: auto; vertical-align: -0.9pt; margin-right: 3pt; fill: #000; }
+
+h2 {
+  font-size: 12pt; font-weight: 400; line-height: 14.4pt; padding-bottom: 1.84pt;
+  border-bottom: 0.4pt solid #000; margin-top: var(--sec-gap);
+}
+.sec { padding-left: 10.8pt; padding-right: 5.4pt; }
+.contact + h2 { margin-top: calc(var(--sec-gap) + 6.9pt); }
+.sec.skills { padding-bottom: 6.4pt; }
+.sec.lst { padding-bottom: 2.5pt; }
+.sec > :first-child { margin-top: 3pt; }
+.sec.skills > :first-child { margin-top: 3.4pt; }
+.sec.lst > .proj:first-child { margin-top: 3.7pt; }
+
+.row { display: flex; justify-content: space-between; align-items: baseline; }
+.entry { margin-top: var(--entry-gap); }
+.entry .t { font-size: 10.9pt; font-weight: 700; line-height: 13.6pt; }
+.entry .d { font-size: 10.9pt; line-height: 13.6pt; }
+.entry .s, .entry .l { font-style: italic; font-size: 10pt; line-height: 12.9pt; }
+.proj { margin-top: calc(var(--entry-gap) + 4.3pt); }
+.proj .t { font-size: 10pt; font-weight: 700; line-height: 13.6pt; }
+.proj .stack { font-style: italic; font-weight: 400; }
+
+.skills p { line-height: var(--line); }
+.skills b { font-weight: 700; }
+
+ul { list-style: none; padding-left: 14.7pt; }
+li { position: relative; padding-left: 9.3pt; line-height: var(--blt-line); margin-top: var(--blt-gap); }
+li::before {
+  content: ""; position: absolute; left: -0.4pt; top: 0.5em; width: 3.2pt; height: 3.2pt;
+  border-radius: 50%; background: #000;
+}
+.ach ul { padding-left: 5pt; }
